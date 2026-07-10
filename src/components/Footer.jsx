@@ -1,4 +1,4 @@
-    import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { Clock, MapPin, Phone } from "lucide-react";
 
 function Footer() {
@@ -90,14 +90,41 @@ function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-6 py-6 text-sm text-white/45 sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            © {new Date().getFullYear()} Tokyo Cafe. All rights reserved.
-          </p>
+  <div className="mx-auto flex max-w-7xl flex-col gap-6 px-6 py-6 md:flex-row md:items-center md:justify-between">
 
-          <p>Authentic Japanese cuisine in Connecticut.</p>
-        </div>
-      </div>
+    {/* Left */}
+    <div>
+      <p className="text-sm text-white/45">
+        © {new Date().getFullYear()} Tokyo Cafe. All rights reserved.
+      </p>
+
+      <p className="mt-1 text-sm text-white/30">
+        Authentic Japanese cuisine in Connecticut.
+      </p>
+    </div>
+
+    {/* Right */}
+    <a
+      href="https://getmordecai.com"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="group flex items-center gap-3 self-start rounded-full border border-white/10 bg-white/5 px-4 py-2 transition hover:border-[#C89B3C] hover:bg-white/10"
+    >
+      <span className="text-sm text-white/50 transition group-hover:text-white">
+        Developed by
+      </span>
+
+      <img
+        src="/MordecAI_logo.png"
+        alt="MordecAI"
+        className="h-7 w-auto transition group-hover:scale-105"
+      />
+    </a>
+
+  </div>
+</div>
+
+      
     </footer>
   );
 }
